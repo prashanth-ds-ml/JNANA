@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# LaTeX build output (jnana_v1.pdf is tracked on purpose)
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/build.log
+paper/jnana_v1_new.pdf
+paper/jnana_v1_overleaf.zip
+
+# Secrets and local files
+.env
+.env.*
+.DS_Store
+Thumbs.db
