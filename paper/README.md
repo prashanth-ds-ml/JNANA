@@ -15,5 +15,4 @@ authors' analysis scripts from the raw annotation export. That export is not pub
 so those scripts are not in this repository. Every dataset number can be checked from public files with
 `code/rebuild_from_release.py`, and every results-table row with `code/score_submission.py predictions/<file>.jsonl`.
 
-Red `[TODO: ...]` marks in the PDF: the Zenodo DOI and the GitHub URL (Data and Code paragraph, near the end of
-`paper.tex`).
+Data DOI: https://doi.org/10.5281/zenodo.24964447. The PDF has no `[TODO: ...]` marks.

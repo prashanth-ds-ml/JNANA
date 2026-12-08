@@ -48,6 +48,8 @@ collaborator invitation for `vipplavai/Jnana`; please accept it. The old `vippla
 the leaderboard is dropped from the paper, and its git history contains an old database password.
 
 **Step 2: Zenodo, new version of your existing record.**
+> **Changed 2026-12-06:** Prashanth makes a NEW Zenodo record under his own account (you stay a creator) and links it
+> to your earlier record, so you don't need to do this step. Please just confirm you're OK with the arXiv posting.
 - On your earlier JNANA record, click **New version**. That keeps one "all versions" DOI linking the old and new records.
 - Files: a zip of this repository (without this HANDOFF.md) and `paper/jnana_v1.pdf`.
 - Metadata: copy the fields from `.zenodo.json` (title, version 1.1, creators, description, licence CC BY-SA 4.0,
