@@ -42,8 +42,8 @@ Target: on arXiv by late December 2026.
 
 The order matters: the paper needs the DOI before it goes to arXiv.
 
-**Step 1: GitHub (done).** The repository is at `https://github.com/vipplavai/Jnana`, which the paper cites.
-An identical copy is at `https://github.com/prashanth-ds-ml/JNANA`; every change is pushed to both. You'll get a
+**Step 1: GitHub (done).** The repository is at `https://github.com/prashanth-ds-ml/JNANA`, which the paper cites.
+An identical copy is at `https://github.com/vipplavai/Jnana`; every change is pushed to both. You'll get a
 collaborator invitation for `vipplavai/Jnana`; please accept it. The old `vipplavai/JNANA_leaderboard` is to be deleted:
 the leaderboard is dropped from the paper, and its git history contains an old database password.
 
@@ -55,7 +55,7 @@ the leaderboard is dropped from the paper, and its git history contains an old d
 - Metadata: copy the fields from `.zenodo.json` (title, version 1.1, creators, description, licence CC BY-SA 4.0,
   keywords, language).
 - Resource type: Dataset.
-- Related works: `https://github.com/vipplavai/Jnana`, relation "Is supplemented by".
+- Related works: `https://github.com/prashanth-ds-ml/JNANA`, relation "Is supplemented by".
 - Under "Digital Object Identifier", choose to **get a DOI now** (reserve it) and note it. Don't publish yet if you want
   the record to link to the arXiv paper from day one; otherwise publish now and add the arXiv link later (Zenodo lets
   you edit metadata after publishing).

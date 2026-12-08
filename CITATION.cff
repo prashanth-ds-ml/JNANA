@@ -9,7 +9,7 @@ authors:
     given-names: Prashanth
   - family-names: Vaddi
     given-names: Vineel
-repository-code: "https://github.com/vipplavai/Jnana"
+repository-code: "https://github.com/prashanth-ds-ml/JNANA"
 license: CC-BY-SA-4.0
 keywords: [Telugu, question answering, dataset, low-resource languages, Indic NLP, annotation, inter-annotator agreement]
 preferred-citation:
